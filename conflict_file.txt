@@ -1,2 +1,3 @@
-Content from branch B
+Resolved content from both branches
+
 
